@@ -1,7 +1,7 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:inline_tab_view/inline_tab_view.dart';
 import 'package:inline_tab_view/src/offscreen_focus_exclusion_builder.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   testWidgets('hidden children are not focusable', (tester) async {

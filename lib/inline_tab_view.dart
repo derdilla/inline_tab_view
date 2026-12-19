@@ -1,6 +1,6 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:inline_tab_view/src/inline_tab_view_widget.dart';
 import 'package:inline_tab_view/src/offscreen_focus_exclusion_builder.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A height adjusting widget switcher that displays the widget which
 /// corresponds to the currently selected tab.
