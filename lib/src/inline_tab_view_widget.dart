@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:inline_tab_view/inline_tab_view.dart';
 import 'package:inline_tab_view/src/inline_tab_view_render_object.dart';

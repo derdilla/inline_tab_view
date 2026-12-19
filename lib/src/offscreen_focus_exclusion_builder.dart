@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Only allow focus of the visible widget and block focus during animation by
 /// wrapping children in [ExcludeFocus].
