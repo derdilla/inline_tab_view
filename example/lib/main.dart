@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:inline_tab_view/inline_tab_view.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(MaterialApp(

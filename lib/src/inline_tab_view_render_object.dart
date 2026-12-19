@@ -1,9 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-
 import 'package:inline_tab_view/src/inline_tab_view_parent_data.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A render object that displays a tab, animated its height, and allows
 /// dragging to switch tabs.

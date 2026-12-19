@@ -1,3 +1,7 @@
+## 1.1.0
+
+* Compatibility with flutter 3.50 material_ui package
+
 ## 1.0.2
 
 * Follow latest flutter lints
